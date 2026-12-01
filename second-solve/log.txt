@@ -1,0 +1,321 @@
+2026-11-30T09:53:27Z pass2 start on <host>, pid 1935001, ceiling 72, tl1 7200, tl2 14400, heavy >= 600 s (at most 24 at once)
+2026-11-30T09:53:27Z verify_cert.py sha256 fa5935134b00514cfaa3510df30ed7ddabb4ac295e75de9c91a3e3f5be1e55c6 | pass2.py sha256 061be7e1e5d1eb50de4fe25910c33b5a6d9dd6877fd0fa00e16874d7d11e101c
+2026-11-30T09:53:27Z tool kissat 9532e57a7bcb18d885aad1a11f32e11cedf3cfc1f250b529b88d51d432309015
+2026-11-30T09:53:27Z tool cadical 124316ed782529455d22006747c76cef24e537e273ce9ea5d8430ee2c2d9424d
+2026-11-30T09:53:27Z tool drat-trim 92f0aa9575ed519d66a99b8b1b3dde6ece4618ae4c202a3a4b200265dda0aa7a
+2026-11-30T09:53:27Z tool lrat-check e9e71c96b68dc9ed22db35d7581e613e6b161ffbc82c20cba5699f8320a065b8
+2026-11-30T09:53:27Z input r5_117_69/root.cnf sha256 ca17e143b4bb2c0c23a903343394d65d2146d90b0d596f9b0be91dfb711eddae
+2026-11-30T09:53:27Z input r5_117_69/cover.cnf sha256 e3263b71ffffac23c7e9c0e1a16cb6848c4c4b9829d7fe6bc1dbb9c1c9566132
+2026-11-30T09:53:27Z input r5_117_69/root.map.json sha256 69d32c9522cc59929b332998b5d1d494352a2a6870dfa4eba1c2e0bbb7d145bf
+2026-11-30T09:53:27Z input r5_117_69/nodes.jsonl sha256 10b6856ec1b8b35392cbadb810d4def89d07ada8028308cc8bbb1b56fd67e06a
+2026-11-30T09:53:27Z input r5_117_69 caps caps_k5.txt sha256 f3f296c7460e5334c743baa968dbb30a7d05aec2e09b7b4b914878b78e7f6312
+2026-11-30T09:53:27Z run r5_117_69: k=5 N=117 m=69; root.cnf 1085 variables, 36846 clauses; cover.cnf = 35193 clauses of root.cnf + 9038 extra clauses (cubes); 9038 cubes matched to a record, 0 not
+2026-11-30T09:53:28Z input r5_119_70/root.cnf sha256 6b9978e8a0bb3151358c073773206ab0eb4a98ed5bf4abb427b2aa539eff7d2c
+2026-11-30T09:53:28Z input r5_119_70/cover.cnf sha256 207fd2fbc3ff5c38bc9ee4a4df4a7ed2975a5c5a547c7bed1026c39f31328d09
+2026-11-30T09:53:28Z input r5_119_70/root.map.json sha256 34e127062acf33ec156a8e288699e09d1330b58f14bf6fac7cac2d49e6b9cb8c
+2026-11-30T09:53:28Z input r5_119_70/nodes.jsonl sha256 7787f8d106ec0eac6aab9665befd3266f1f64286c986a21b5eb29a3f273352e4
+2026-11-30T09:53:28Z input r5_119_70 caps k5_c117.txt sha256 ac6c0dc7754fcaef25b25954220a28e696ef6d5f7ce0cf59f7739900c2b93566
+2026-11-30T09:53:28Z run r5_119_70: k=5 N=119 m=70; root.cnf 1105 variables, 37164 clauses; cover.cnf = 35453 clauses of root.cnf + 6249 extra clauses (cubes); 6249 cubes matched to a record, 0 not
+2026-11-30T09:53:28Z input r5_121_71/root.cnf sha256 97477476c32472def89001d1b38a08b66a84952b3d403e9a6677c751b65d516c
+2026-11-30T09:53:28Z input r5_121_71/cover.cnf sha256 e07e2ba2aafbec580b219a37476d4c6971b0b93234b85dc67fa742bc13299be4
+2026-11-30T09:53:28Z input r5_121_71/root.map.json sha256 3596b8e3f637eb4aa3a355c7fe7e51a054d22c921e2288adc77a1aebfd9fc689
+2026-11-30T09:53:28Z input r5_121_71/nodes.jsonl sha256 1133efe2fa92ac9108a33cdbdfe714cbe6501148001d140cd5a139a1cecf22c9
+2026-11-30T09:53:28Z input r5_121_71 caps k5_c120.txt sha256 51d1bf454522f14abcf009cd79cfff84647421552f715d2e4096de8c0c34f2e9
+2026-11-30T09:53:28Z run r5_121_71: k=5 N=121 m=71; root.cnf 1125 variables, 37488 clauses; cover.cnf = 35718 clauses of root.cnf + 13616 extra clauses (cubes); 13616 cubes matched to a record, 0 not
+2026-11-30T09:53:28Z jobs: 9 audit/cover, 28655 light cubes, 248 heavy cubes, 0 second attempts; already in results.jsonl: 0 lines
+2026-11-30T09:59:28Z jobs at once 72 -> 64 (ceiling 72, throttled 18% of the periods, 368 GB available)
+2026-11-30T10:00:28Z jobs at once 64 -> 56 (ceiling 72, throttled 18% of the periods, 364 GB available)
+2026-11-30T10:01:29Z jobs at once 56 -> 48 (ceiling 72, throttled 13% of the periods, 367 GB available)
+2026-11-30T10:03:29Z jobs at once 48 -> 40 (ceiling 72, throttled 19% of the periods, 361 GB available)
+2026-11-30T10:03:29Z progress: 219 jobs finished in this start (219 verified, 0 problems), 28645 left, 48 running, 5.3 h of solver and checker time
+2026-11-30T10:05:59Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 365 GB available)
+2026-11-30T10:07:59Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 353 GB available)
+2026-11-30T10:09:59Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 348 GB available)
+2026-11-30T10:11:59Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 346 GB available)
+2026-11-30T10:13:29Z progress: 333 jobs finished in this start (333 verified, 0 problems), 28523 left, 56 running, 9.1 h of solver and checker time
+2026-11-30T10:13:59Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 341 GB available)
+2026-11-30T10:15:59Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 341 GB available)
+2026-11-30T10:17:59Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 339 GB available)
+2026-11-30T10:19:29Z jobs at once 68 -> 60 (ceiling 72, throttled 17% of the periods, 333 GB available)
+2026-11-30T10:19:59Z jobs at once 60 -> 52 (ceiling 72, throttled 21% of the periods, 330 GB available)
+2026-11-30T10:21:59Z jobs at once 52 -> 44 (ceiling 72, throttled 24% of the periods, 337 GB available)
+2026-11-30T10:23:29Z progress: 456 jobs finished in this start (456 verified, 0 problems), 28412 left, 44 running, 14.6 h of solver and checker time
+2026-11-30T10:24:59Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 337 GB available)
+2026-11-30T10:26:59Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 336 GB available)
+2026-11-30T10:28:59Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 340 GB available)
+2026-11-30T10:33:29Z progress: 612 jobs finished in this start (612 verified, 0 problems), 28244 left, 56 running, 21.5 h of solver and checker time
+2026-11-30T10:34:59Z jobs at once 56 -> 48 (ceiling 72, throttled 27% of the periods, 332 GB available)
+2026-11-30T10:36:59Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 326 GB available)
+2026-11-30T10:38:59Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 330 GB available)
+2026-11-30T10:39:59Z jobs at once 56 -> 48 (ceiling 72, throttled 13% of the periods, 323 GB available)
+2026-11-30T10:41:29Z jobs at once 48 -> 40 (ceiling 72, throttled 22% of the periods, 317 GB available)
+2026-11-30T10:42:59Z jobs at once 40 -> 32 (ceiling 72, throttled 18% of the periods, 332 GB available)
+2026-11-30T10:43:29Z progress: 703 jobs finished in this start (703 verified, 0 problems), 28171 left, 38 running, 28.4 h of solver and checker time
+2026-11-30T10:45:29Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 329 GB available)
+2026-11-30T10:47:29Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 336 GB available)
+2026-11-30T10:49:29Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 338 GB available)
+2026-11-30T10:49:59Z jobs at once 44 -> 36 (ceiling 72, throttled 13% of the periods, 336 GB available)
+2026-11-30T10:50:29Z jobs at once 36 -> 28 (ceiling 72, throttled 12% of the periods, 339 GB available)
+2026-11-30T10:52:29Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 337 GB available)
+2026-11-30T10:53:29Z progress: 751 jobs finished in this start (751 verified, 0 problems), 28129 left, 32 running, 35.9 h of solver and checker time
+2026-11-30T10:54:29Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 341 GB available)
+2026-11-30T10:56:29Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 343 GB available)
+2026-11-30T10:58:29Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 328 GB available)
+2026-11-30T11:00:29Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 327 GB available)
+2026-11-30T11:02:29Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 337 GB available)
+2026-11-30T11:03:29Z progress: 867 jobs finished in this start (867 verified, 0 problems), 27993 left, 52 running, 42.7 h of solver and checker time
+2026-11-30T11:04:29Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 323 GB available)
+2026-11-30T11:06:29Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 323 GB available)
+2026-11-30T11:08:29Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 331 GB available)
+2026-11-30T11:10:29Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 329 GB available)
+2026-11-30T11:12:29Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 329 GB available)
+2026-11-30T11:13:29Z progress: 1041 jobs finished in this start (1041 verified, 0 problems), 27799 left, 72 running, 53.1 h of solver and checker time
+2026-11-30T11:19:59Z jobs at once 72 -> 64 (ceiling 72, throttled 42% of the periods, 329 GB available)
+2026-11-30T11:20:59Z jobs at once 64 -> 56 (ceiling 72, throttled 11% of the periods, 333 GB available)
+2026-11-30T11:22:59Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 336 GB available)
+2026-11-30T11:23:29Z progress: 1266 jobs finished in this start (1266 verified, 0 problems), 27586 left, 60 running, 67.1 h of solver and checker time
+2026-11-30T11:24:59Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 333 GB available)
+2026-11-30T11:25:29Z jobs at once 64 -> 56 (ceiling 72, throttled 22% of the periods, 330 GB available)
+2026-11-30T11:25:59Z jobs at once 56 -> 48 (ceiling 72, throttled 12% of the periods, 336 GB available)
+2026-11-30T11:30:29Z jobs at once 48 -> 40 (ceiling 72, throttled 25% of the periods, 334 GB available)
+2026-11-30T11:32:29Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 335 GB available)
+2026-11-30T11:33:29Z progress: 1404 jobs finished in this start (1404 verified, 0 problems), 27464 left, 44 running, 78.1 h of solver and checker time
+2026-11-30T11:34:29Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 338 GB available)
+2026-11-30T11:35:59Z jobs at once 48 -> 40 (ceiling 72, throttled 21% of the periods, 335 GB available)
+2026-11-30T11:37:59Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 335 GB available)
+2026-11-30T11:41:29Z jobs at once 44 -> 36 (ceiling 72, throttled 41% of the periods, 326 GB available)
+2026-11-30T11:42:59Z jobs at once 36 -> 28 (ceiling 72, throttled 15% of the periods, 334 GB available)
+2026-11-30T11:43:29Z jobs at once 28 -> 20 (ceiling 72, throttled 42% of the periods, 330 GB available)
+2026-11-30T11:43:29Z progress: 1502 jobs finished in this start (1502 verified, 0 problems), 27374 left, 36 running, 82.7 h of solver and checker time
+2026-11-30T11:45:59Z jobs at once 20 -> 12 (ceiling 72, throttled 11% of the periods, 338 GB available)
+2026-11-30T11:53:29Z progress: 1518 jobs finished in this start (1518 verified, 0 problems), 27374 left, 20 running, 88.2 h of solver and checker time
+2026-11-30T11:57:59Z jobs at once 12 -> 16 (ceiling 72, throttled 0% of the periods, 342 GB available)
+2026-11-30T12:00:29Z jobs at once 16 -> 20 (ceiling 72, throttled 0% of the periods, 345 GB available)
+2026-11-30T12:02:29Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 345 GB available)
+2026-11-30T12:03:29Z progress: 1523 jobs finished in this start (1523 verified, 0 problems), 27365 left, 24 running, 92.0 h of solver and checker time
+2026-11-30T12:04:29Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 345 GB available)
+2026-11-30T12:06:29Z jobs at once 28 -> 20 (ceiling 72, throttled 16% of the periods, 333 GB available)
+2026-11-30T12:08:30Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 347 GB available)
+2026-11-30T12:11:00Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 350 GB available)
+2026-11-30T12:13:00Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 346 GB available)
+2026-11-30T12:13:30Z progress: 1546 jobs finished in this start (1546 verified, 0 problems), 27334 left, 32 running, 98.0 h of solver and checker time
+2026-11-30T12:15:00Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 335 GB available)
+2026-11-30T12:18:30Z jobs at once 36 -> 28 (ceiling 72, throttled 18% of the periods, 339 GB available)
+2026-11-30T12:20:00Z jobs at once 28 -> 20 (ceiling 72, throttled 21% of the periods, 340 GB available)
+2026-11-30T12:22:00Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 342 GB available)
+2026-11-30T12:23:30Z progress: 1583 jobs finished in this start (1583 verified, 0 problems), 27305 left, 24 running, 106.5 h of solver and checker time
+2026-11-30T12:24:00Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 331 GB available)
+2026-11-30T12:26:00Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 334 GB available)
+2026-11-30T12:28:00Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 319 GB available)
+2026-11-30T12:30:00Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 313 GB available)
+2026-11-30T12:33:30Z progress: 1636 jobs finished in this start (1636 verified, 0 problems), 27236 left, 40 running, 109.5 h of solver and checker time
+2026-11-30T12:35:00Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T12:37:00Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 312 GB available)
+2026-11-30T12:39:00Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 306 GB available)
+2026-11-30T12:41:00Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 307 GB available)
+2026-11-30T12:43:00Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 318 GB available)
+2026-11-30T12:43:30Z progress: 1756 jobs finished in this start (1756 verified, 0 problems), 27096 left, 60 running, 118.1 h of solver and checker time
+2026-11-30T12:45:00Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 311 GB available)
+2026-11-30T12:47:00Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 314 GB available)
+2026-11-30T12:50:00Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 312 GB available)
+2026-11-30T12:53:30Z progress: 1944 jobs finished in this start (1944 verified, 0 problems), 26896 left, 72 running, 127.5 h of solver and checker time
+2026-11-30T13:03:30Z progress: 2151 jobs finished in this start (2151 verified, 0 problems), 26689 left, 72 running, 139.1 h of solver and checker time
+2026-11-30T13:13:30Z progress: 2343 jobs finished in this start (2343 verified, 0 problems), 26497 left, 72 running, 151.4 h of solver and checker time
+2026-11-30T13:22:30Z jobs at once 72 -> 64 (ceiling 72, throttled 14% of the periods, 304 GB available)
+2026-11-30T13:23:00Z jobs at once 64 -> 56 (ceiling 72, throttled 15% of the periods, 316 GB available)
+2026-11-30T13:23:30Z progress: 2538 jobs finished in this start (2538 verified, 0 problems), 26314 left, 60 running, 162.6 h of solver and checker time
+2026-11-30T13:24:30Z jobs at once 56 -> 48 (ceiling 72, throttled 12% of the periods, 308 GB available)
+2026-11-30T13:25:00Z jobs at once 48 -> 40 (ceiling 72, throttled 12% of the periods, 307 GB available)
+2026-11-30T13:31:00Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 323 GB available)
+2026-11-30T13:33:00Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T13:33:30Z progress: 2616 jobs finished in this start (2616 verified, 0 problems), 26248 left, 48 running, 172.1 h of solver and checker time
+2026-11-30T13:35:00Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 320 GB available)
+2026-11-30T13:37:00Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T13:39:00Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T13:41:00Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 328 GB available)
+2026-11-30T13:43:00Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 314 GB available)
+2026-11-30T13:43:30Z progress: 2813 jobs finished in this start (2813 verified, 0 problems), 26031 left, 68 running, 184.0 h of solver and checker time
+2026-11-30T13:45:00Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 315 GB available)
+2026-11-30T13:53:31Z progress: 3007 jobs finished in this start (3007 verified, 0 problems), 25833 left, 72 running, 194.6 h of solver and checker time
+2026-11-30T14:03:31Z progress: 3237 jobs finished in this start (3237 verified, 0 problems), 25603 left, 72 running, 206.3 h of solver and checker time
+2026-11-30T14:13:31Z progress: 3466 jobs finished in this start (3466 verified, 0 problems), 25374 left, 72 running, 217.1 h of solver and checker time
+2026-11-30T14:18:01Z jobs at once 72 -> 64 (ceiling 72, throttled 48% of the periods, 306 GB available)
+2026-11-30T14:18:31Z jobs at once 64 -> 56 (ceiling 72, throttled 35% of the periods, 306 GB available)
+2026-11-30T14:19:01Z jobs at once 56 -> 48 (ceiling 72, throttled 28% of the periods, 308 GB available)
+2026-11-30T14:20:01Z jobs at once 48 -> 40 (ceiling 72, throttled 25% of the periods, 310 GB available)
+2026-11-30T14:22:01Z jobs at once 40 -> 32 (ceiling 72, throttled 13% of the periods, 320 GB available)
+2026-11-30T14:23:31Z progress: 3581 jobs finished in this start (3581 verified, 0 problems), 25295 left, 36 running, 229.2 h of solver and checker time
+2026-11-30T14:24:01Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 327 GB available)
+2026-11-30T14:26:01Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 307 GB available)
+2026-11-30T14:28:01Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 307 GB available)
+2026-11-30T14:30:01Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 324 GB available)
+2026-11-30T14:32:01Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T14:32:31Z jobs at once 52 -> 44 (ceiling 72, throttled 22% of the periods, 315 GB available)
+2026-11-30T14:33:31Z progress: 3665 jobs finished in this start (3665 verified, 0 problems), 25203 left, 44 running, 236.2 h of solver and checker time
+2026-11-30T14:34:01Z jobs at once 44 -> 36 (ceiling 72, throttled 81% of the periods, 301 GB available)
+2026-11-30T14:34:31Z jobs at once 36 -> 28 (ceiling 72, throttled 52% of the periods, 310 GB available)
+2026-11-30T14:35:01Z jobs at once 28 -> 20 (ceiling 72, throttled 27% of the periods, 304 GB available)
+2026-11-30T14:39:31Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 322 GB available)
+2026-11-30T14:41:31Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 308 GB available)
+2026-11-30T14:43:31Z progress: 3695 jobs finished in this start (3695 verified, 0 problems), 25189 left, 28 running, 243.5 h of solver and checker time
+2026-11-30T14:47:31Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 295 GB available)
+2026-11-30T14:49:31Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 300 GB available)
+2026-11-30T14:52:01Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 305 GB available)
+2026-11-30T14:53:31Z progress: 3740 jobs finished in this start (3740 verified, 0 problems), 25132 left, 40 running, 249.3 h of solver and checker time
+2026-11-30T14:54:01Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 303 GB available)
+2026-11-30T14:56:01Z jobs at once 44 -> 48 (ceiling 72, throttled 1% of the periods, 300 GB available)
+2026-11-30T14:58:31Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 299 GB available)
+2026-11-30T15:02:31Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 297 GB available)
+2026-11-30T15:03:31Z progress: 3841 jobs finished in this start (3841 verified, 0 problems), 25015 left, 56 running, 254.2 h of solver and checker time
+2026-11-30T15:04:31Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 296 GB available)
+2026-11-30T15:06:31Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 305 GB available)
+2026-11-30T15:09:31Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 289 GB available)
+2026-11-30T15:12:01Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 300 GB available)
+2026-11-30T15:12:31Z jobs at once 72 -> 64 (ceiling 72, throttled 13% of the periods, 295 GB available)
+2026-11-30T15:13:31Z progress: 3968 jobs finished in this start (3968 verified, 0 problems), 24880 left, 64 running, 261.8 h of solver and checker time
+2026-11-30T15:14:31Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 300 GB available)
+2026-11-30T15:18:02Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 300 GB available)
+2026-11-30T15:23:32Z progress: 4160 jobs finished in this start (4160 verified, 0 problems), 24680 left, 72 running, 273.7 h of solver and checker time
+2026-11-30T15:29:02Z jobs at once 72 -> 64 (ceiling 72, throttled 11% of the periods, 290 GB available)
+2026-11-30T15:29:32Z jobs at once 64 -> 56 (ceiling 72, throttled 34% of the periods, 289 GB available)
+2026-11-30T15:31:32Z jobs at once 56 -> 48 (ceiling 72, throttled 16% of the periods, 303 GB available)
+2026-11-30T15:32:02Z jobs at once 48 -> 40 (ceiling 72, throttled 16% of the periods, 302 GB available)
+2026-11-30T15:33:32Z jobs at once 40 -> 32 (ceiling 72, throttled 13% of the periods, 298 GB available)
+2026-11-30T15:33:32Z progress: 4291 jobs finished in this start (4291 verified, 0 problems), 24577 left, 44 running, 287.9 h of solver and checker time
+2026-11-30T15:35:02Z jobs at once 32 -> 24 (ceiling 72, throttled 17% of the periods, 301 GB available)
+2026-11-30T15:36:02Z jobs at once 24 -> 16 (ceiling 72, throttled 19% of the periods, 303 GB available)
+2026-11-30T15:40:02Z jobs at once 16 -> 12 (ceiling 72, throttled 12% of the periods, 309 GB available)
+2026-11-30T15:43:32Z progress: 4320 jobs finished in this start (4320 verified, 0 problems), 24577 left, 15 running, 295.6 h of solver and checker time
+2026-11-30T15:46:32Z jobs at once 12 -> 16 (ceiling 72, throttled 0% of the periods, 312 GB available)
+2026-11-30T15:50:32Z jobs at once 16 -> 20 (ceiling 72, throttled 0% of the periods, 313 GB available)
+2026-11-30T15:53:32Z progress: 4367 jobs finished in this start (4367 verified, 0 problems), 24525 left, 20 running, 300.8 h of solver and checker time
+2026-11-30T15:56:32Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 315 GB available)
+2026-11-30T16:02:02Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 307 GB available)
+2026-11-30T16:03:32Z progress: 4458 jobs finished in this start (4458 verified, 0 problems), 24426 left, 28 running, 305.2 h of solver and checker time
+2026-11-30T16:04:02Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 315 GB available)
+2026-11-30T16:06:02Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 318 GB available)
+2026-11-30T16:09:32Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 301 GB available)
+2026-11-30T16:13:02Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 305 GB available)
+2026-11-30T16:13:32Z progress: 4620 jobs finished in this start (4620 verified, 0 problems), 24248 left, 44 running, 310.1 h of solver and checker time
+2026-11-30T16:15:02Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 304 GB available)
+2026-11-30T16:18:32Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 296 GB available)
+2026-11-30T16:20:32Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 291 GB available)
+2026-11-30T16:23:32Z progress: 4820 jobs finished in this start (4820 verified, 0 problems), 24036 left, 56 running, 317.2 h of solver and checker time
+2026-11-30T16:25:02Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 283 GB available)
+2026-11-30T16:28:02Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 292 GB available)
+2026-11-30T16:33:32Z progress: 5081 jobs finished in this start (5081 verified, 0 problems), 23767 left, 64 running, 327.9 h of solver and checker time
+2026-11-30T16:35:32Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 287 GB available)
+2026-11-30T16:37:02Z jobs at once 68 -> 60 (ceiling 72, throttled 12% of the periods, 285 GB available)
+2026-11-30T16:39:02Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 287 GB available)
+2026-11-30T16:41:02Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 283 GB available)
+2026-11-30T16:43:32Z progress: 5333 jobs finished in this start (5333 verified, 0 problems), 23511 left, 68 running, 338.7 h of solver and checker time
+2026-11-30T16:44:02Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 280 GB available)
+2026-11-30T16:53:33Z progress: 5622 jobs finished in this start (5622 verified, 0 problems), 23218 left, 72 running, 349.6 h of solver and checker time
+2026-11-30T17:03:33Z progress: 5892 jobs finished in this start (5892 verified, 0 problems), 22948 left, 72 running, 360.8 h of solver and checker time
+2026-11-30T17:13:33Z progress: 6173 jobs finished in this start (6173 verified, 0 problems), 22667 left, 72 running, 372.6 h of solver and checker time
+2026-11-30T17:23:33Z progress: 6488 jobs finished in this start (6488 verified, 0 problems), 22352 left, 72 running, 385.4 h of solver and checker time
+2026-11-30T17:33:33Z progress: 6815 jobs finished in this start (6815 verified, 0 problems), 22025 left, 72 running, 399.0 h of solver and checker time
+2026-11-30T17:43:33Z progress: 7155 jobs finished in this start (7155 verified, 0 problems), 21685 left, 72 running, 410.1 h of solver and checker time
+2026-11-30T17:53:33Z progress: 7460 jobs finished in this start (7460 verified, 0 problems), 21380 left, 72 running, 421.7 h of solver and checker time
+2026-11-30T18:03:33Z progress: 7780 jobs finished in this start (7780 verified, 0 problems), 21060 left, 72 running, 433.1 h of solver and checker time
+2026-11-30T18:13:33Z progress: 8055 jobs finished in this start (8055 verified, 0 problems), 20785 left, 72 running, 445.0 h of solver and checker time
+2026-11-30T18:23:33Z progress: 8358 jobs finished in this start (8358 verified, 0 problems), 20482 left, 72 running, 457.0 h of solver and checker time
+2026-11-30T18:33:33Z progress: 8641 jobs finished in this start (8641 verified, 0 problems), 20199 left, 72 running, 470.1 h of solver and checker time
+2026-11-30T18:41:04Z jobs at once 72 -> 64 (ceiling 72, throttled 33% of the periods, 270 GB available)
+2026-11-30T18:42:04Z jobs at once 64 -> 56 (ceiling 72, throttled 30% of the periods, 273 GB available)
+2026-11-30T18:42:34Z jobs at once 56 -> 48 (ceiling 72, throttled 32% of the periods, 269 GB available)
+2026-11-30T18:43:34Z progress: 8903 jobs finished in this start (8903 verified, 0 problems), 19961 left, 48 running, 481.4 h of solver and checker time
+2026-11-30T18:44:34Z jobs at once 48 -> 40 (ceiling 72, throttled 30% of the periods, 271 GB available)
+2026-11-30T18:45:34Z jobs at once 40 -> 32 (ceiling 72, throttled 22% of the periods, 281 GB available)
+2026-11-30T18:47:34Z jobs at once 32 -> 24 (ceiling 72, throttled 22% of the periods, 282 GB available)
+2026-11-30T18:48:04Z jobs at once 24 -> 16 (ceiling 72, throttled 12% of the periods, 281 GB available)
+2026-11-30T18:49:34Z jobs at once 16 -> 12 (ceiling 72, throttled 12% of the periods, 273 GB available)
+2026-11-30T18:53:34Z progress: 8990 jobs finished in this start (8990 verified, 0 problems), 19910 left, 12 running, 488.7 h of solver and checker time
+2026-11-30T18:57:34Z jobs at once 12 -> 16 (ceiling 72, throttled 0% of the periods, 294 GB available)
+2026-11-30T18:59:34Z jobs at once 16 -> 20 (ceiling 72, throttled 0% of the periods, 295 GB available)
+2026-11-30T19:01:34Z jobs at once 20 -> 24 (ceiling 72, throttled 0% of the periods, 285 GB available)
+2026-11-30T19:03:34Z jobs at once 24 -> 28 (ceiling 72, throttled 0% of the periods, 288 GB available)
+2026-11-30T19:03:34Z progress: 9058 jobs finished in this start (9058 verified, 0 problems), 19830 left, 24 running, 491.6 h of solver and checker time
+2026-11-30T19:05:34Z jobs at once 28 -> 32 (ceiling 72, throttled 0% of the periods, 283 GB available)
+2026-11-30T19:07:34Z jobs at once 32 -> 36 (ceiling 72, throttled 0% of the periods, 283 GB available)
+2026-11-30T19:09:34Z jobs at once 36 -> 40 (ceiling 72, throttled 0% of the periods, 282 GB available)
+2026-11-30T19:11:34Z jobs at once 40 -> 44 (ceiling 72, throttled 0% of the periods, 288 GB available)
+2026-11-30T19:13:34Z jobs at once 44 -> 48 (ceiling 72, throttled 0% of the periods, 280 GB available)
+2026-11-30T19:13:34Z progress: 9230 jobs finished in this start (9230 verified, 0 problems), 19638 left, 44 running, 497.1 h of solver and checker time
+2026-11-30T19:15:34Z jobs at once 48 -> 52 (ceiling 72, throttled 0% of the periods, 275 GB available)
+2026-11-30T19:17:34Z jobs at once 52 -> 56 (ceiling 72, throttled 0% of the periods, 282 GB available)
+2026-11-30T19:21:34Z jobs at once 56 -> 60 (ceiling 72, throttled 0% of the periods, 273 GB available)
+2026-11-30T19:23:34Z progress: 9466 jobs finished in this start (9466 verified, 0 problems), 19386 left, 60 running, 504.3 h of solver and checker time
+2026-11-30T19:24:34Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 269 GB available)
+2026-11-30T19:26:34Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 276 GB available)
+2026-11-30T19:28:34Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 274 GB available)
+2026-11-30T19:33:34Z progress: 9708 jobs finished in this start (9708 verified, 0 problems), 19132 left, 72 running, 514.2 h of solver and checker time
+2026-11-30T19:43:34Z progress: 9983 jobs finished in this start (9983 verified, 0 problems), 18857 left, 72 running, 527.3 h of solver and checker time
+2026-11-30T19:53:34Z progress: 10282 jobs finished in this start (10282 verified, 0 problems), 18558 left, 72 running, 539.4 h of solver and checker time
+2026-11-30T20:03:34Z progress: 10552 jobs finished in this start (10552 verified, 0 problems), 18288 left, 72 running, 550.2 h of solver and checker time
+2026-11-30T20:13:34Z progress: 10878 jobs finished in this start (10878 verified, 0 problems), 17962 left, 72 running, 563.4 h of solver and checker time
+2026-11-30T20:23:34Z progress: 11180 jobs finished in this start (11180 verified, 0 problems), 17660 left, 72 running, 575.2 h of solver and checker time
+2026-11-30T20:33:35Z progress: 11495 jobs finished in this start (11495 verified, 0 problems), 17345 left, 72 running, 587.6 h of solver and checker time
+2026-11-30T20:43:35Z progress: 11791 jobs finished in this start (11791 verified, 0 problems), 17049 left, 72 running, 597.7 h of solver and checker time
+2026-11-30T20:53:35Z progress: 12093 jobs finished in this start (12093 verified, 0 problems), 16747 left, 72 running, 610.6 h of solver and checker time
+2026-11-30T21:03:35Z progress: 12450 jobs finished in this start (12450 verified, 0 problems), 16390 left, 72 running, 623.7 h of solver and checker time
+2026-11-30T21:13:35Z progress: 12750 jobs finished in this start (12750 verified, 0 problems), 16090 left, 72 running, 634.8 h of solver and checker time
+2026-11-30T21:23:35Z progress: 13065 jobs finished in this start (13065 verified, 0 problems), 15775 left, 72 running, 646.8 h of solver and checker time
+2026-11-30T21:33:35Z progress: 13363 jobs finished in this start (13363 verified, 0 problems), 15477 left, 72 running, 658.5 h of solver and checker time
+2026-11-30T21:43:35Z progress: 13675 jobs finished in this start (13675 verified, 0 problems), 15165 left, 72 running, 670.8 h of solver and checker time
+2026-11-30T21:53:35Z progress: 13983 jobs finished in this start (13983 verified, 0 problems), 14857 left, 72 running, 683.2 h of solver and checker time
+2026-11-30T22:03:35Z progress: 14291 jobs finished in this start (14291 verified, 0 problems), 14549 left, 72 running, 694.6 h of solver and checker time
+2026-11-30T22:13:35Z progress: 14582 jobs finished in this start (14582 verified, 0 problems), 14258 left, 72 running, 706.5 h of solver and checker time
+2026-11-30T22:23:35Z progress: 14891 jobs finished in this start (14891 verified, 0 problems), 13949 left, 72 running, 719.1 h of solver and checker time
+2026-11-30T22:33:36Z progress: 15208 jobs finished in this start (15208 verified, 0 problems), 13632 left, 72 running, 730.3 h of solver and checker time
+2026-11-30T22:43:36Z progress: 15517 jobs finished in this start (15517 verified, 0 problems), 13323 left, 72 running, 742.5 h of solver and checker time
+2026-11-30T22:53:36Z progress: 15851 jobs finished in this start (15851 verified, 0 problems), 12989 left, 72 running, 755.1 h of solver and checker time
+2026-11-30T23:03:36Z progress: 16129 jobs finished in this start (16129 verified, 0 problems), 12711 left, 72 running, 766.4 h of solver and checker time
+2026-11-30T23:13:36Z progress: 16401 jobs finished in this start (16401 verified, 0 problems), 12439 left, 72 running, 778.5 h of solver and checker time
+2026-11-30T23:23:36Z progress: 16679 jobs finished in this start (16679 verified, 0 problems), 12161 left, 72 running, 790.2 h of solver and checker time
+2026-11-30T23:33:36Z progress: 16998 jobs finished in this start (16998 verified, 0 problems), 11842 left, 72 running, 803.5 h of solver and checker time
+2026-11-30T23:43:36Z progress: 17317 jobs finished in this start (17317 verified, 0 problems), 11523 left, 72 running, 815.3 h of solver and checker time
+2026-11-30T23:53:36Z progress: 17643 jobs finished in this start (17643 verified, 0 problems), 11197 left, 72 running, 827.5 h of solver and checker time
+2026-12-01T00:03:36Z progress: 17963 jobs finished in this start (17963 verified, 0 problems), 10877 left, 72 running, 838.9 h of solver and checker time
+2026-12-01T00:13:36Z progress: 18287 jobs finished in this start (18287 verified, 0 problems), 10553 left, 72 running, 850.7 h of solver and checker time
+2026-12-01T00:23:36Z progress: 18597 jobs finished in this start (18597 verified, 0 problems), 10243 left, 72 running, 862.9 h of solver and checker time
+2026-12-01T00:33:37Z progress: 18909 jobs finished in this start (18909 verified, 0 problems), 9931 left, 72 running, 874.4 h of solver and checker time
+2026-12-01T00:43:37Z progress: 19243 jobs finished in this start (19243 verified, 0 problems), 9597 left, 72 running, 887.7 h of solver and checker time
+2026-12-01T00:53:37Z progress: 19557 jobs finished in this start (19557 verified, 0 problems), 9283 left, 72 running, 899.2 h of solver and checker time
+2026-12-01T01:03:37Z progress: 19836 jobs finished in this start (19836 verified, 0 problems), 9004 left, 72 running, 911.0 h of solver and checker time
+2026-12-01T01:13:37Z progress: 20146 jobs finished in this start (20146 verified, 0 problems), 8694 left, 72 running, 923.3 h of solver and checker time
+2026-12-01T01:23:37Z progress: 20442 jobs finished in this start (20442 verified, 0 problems), 8398 left, 72 running, 935.0 h of solver and checker time
+2026-12-01T01:33:37Z progress: 20758 jobs finished in this start (20758 verified, 0 problems), 8082 left, 72 running, 947.4 h of solver and checker time
+2026-12-01T01:43:37Z progress: 21103 jobs finished in this start (21103 verified, 0 problems), 7737 left, 72 running, 959.0 h of solver and checker time
+2026-12-01T01:53:37Z progress: 21427 jobs finished in this start (21427 verified, 0 problems), 7413 left, 72 running, 971.1 h of solver and checker time
+2026-12-01T02:03:37Z progress: 21740 jobs finished in this start (21740 verified, 0 problems), 7100 left, 72 running, 983.0 h of solver and checker time
+2026-12-01T02:13:37Z progress: 22038 jobs finished in this start (22038 verified, 0 problems), 6802 left, 72 running, 995.7 h of solver and checker time
+2026-12-01T02:23:37Z progress: 22361 jobs finished in this start (22361 verified, 0 problems), 6479 left, 72 running, 1007.5 h of solver and checker time
+2026-12-01T02:33:37Z progress: 22666 jobs finished in this start (22666 verified, 0 problems), 6174 left, 72 running, 1018.6 h of solver and checker time
+2026-12-01T02:43:37Z progress: 22987 jobs finished in this start (22987 verified, 0 problems), 5853 left, 72 running, 1031.0 h of solver and checker time
+2026-12-01T02:48:37Z jobs at once 72 -> 64 (ceiling 72, throttled 11% of the periods, 271 GB available)
+2026-12-01T02:50:38Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 271 GB available)
+2026-12-01T02:51:08Z jobs at once 68 -> 60 (ceiling 72, throttled 36% of the periods, 273 GB available)
+2026-12-01T02:53:08Z jobs at once 60 -> 64 (ceiling 72, throttled 0% of the periods, 275 GB available)
+2026-12-01T02:53:38Z progress: 23290 jobs finished in this start (23290 verified, 0 problems), 5558 left, 64 running, 1042.8 h of solver and checker time
+2026-12-01T02:55:08Z jobs at once 64 -> 68 (ceiling 72, throttled 0% of the periods, 275 GB available)
+2026-12-01T02:57:08Z jobs at once 68 -> 72 (ceiling 72, throttled 0% of the periods, 275 GB available)
+2026-12-01T03:03:38Z progress: 23643 jobs finished in this start (23643 verified, 0 problems), 5197 left, 72 running, 1054.3 h of solver and checker time
+2026-12-01T03:13:38Z progress: 23975 jobs finished in this start (23975 verified, 0 problems), 4865 left, 72 running, 1066.7 h of solver and checker time
+2026-12-01T03:23:38Z progress: 24313 jobs finished in this start (24313 verified, 0 problems), 4527 left, 72 running, 1077.6 h of solver and checker time
+2026-12-01T03:33:38Z progress: 24638 jobs finished in this start (24638 verified, 0 problems), 4202 left, 72 running, 1089.6 h of solver and checker time
+2026-12-01T03:43:38Z progress: 24926 jobs finished in this start (24926 verified, 0 problems), 3914 left, 72 running, 1102.1 h of solver and checker time
+2026-12-01T03:53:38Z progress: 25244 jobs finished in this start (25244 verified, 0 problems), 3596 left, 72 running, 1114.0 h of solver and checker time
+2026-12-01T04:03:38Z progress: 25564 jobs finished in this start (25564 verified, 0 problems), 3276 left, 72 running, 1126.8 h of solver and checker time
+2026-12-01T04:13:38Z progress: 25958 jobs finished in this start (25958 verified, 0 problems), 2882 left, 72 running, 1139.2 h of solver and checker time
+2026-12-01T04:23:38Z progress: 26278 jobs finished in this start (26278 verified, 0 problems), 2562 left, 72 running, 1150.8 h of solver and checker time
+2026-12-01T04:33:38Z progress: 26588 jobs finished in this start (26588 verified, 0 problems), 2252 left, 72 running, 1162.0 h of solver and checker time
+2026-12-01T04:43:38Z progress: 26927 jobs finished in this start (26927 verified, 0 problems), 1913 left, 72 running, 1173.9 h of solver and checker time
+2026-12-01T04:53:38Z progress: 27267 jobs finished in this start (27267 verified, 0 problems), 1573 left, 72 running, 1186.1 h of solver and checker time
+2026-12-01T05:03:38Z progress: 27616 jobs finished in this start (27616 verified, 0 problems), 1224 left, 72 running, 1198.6 h of solver and checker time
+2026-12-01T05:13:38Z progress: 27960 jobs finished in this start (27960 verified, 0 problems), 880 left, 72 running, 1210.6 h of solver and checker time
+2026-12-01T05:23:39Z progress: 28306 jobs finished in this start (28306 verified, 0 problems), 534 left, 72 running, 1222.7 h of solver and checker time
+2026-12-01T05:33:39Z progress: 28666 jobs finished in this start (28666 verified, 0 problems), 174 left, 72 running, 1234.8 h of solver and checker time
+2026-12-01T05:43:39Z progress: 28891 jobs finished in this start (28891 verified, 0 problems), 0 left, 21 running, 1245.8 h of solver and checker time
+2026-12-01T05:53:39Z progress: 28911 jobs finished in this start (28911 verified, 0 problems), 0 left, 1 running, 1249.3 h of solver and checker time
+2026-12-01T05:57:29Z pass2 end: 28912 jobs finished in this start (28912 verified, 0 problems), 0 jobs left
